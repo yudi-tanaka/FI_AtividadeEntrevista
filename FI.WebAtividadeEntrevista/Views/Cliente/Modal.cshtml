@@ -1,0 +1,58 @@
+﻿
+<div id="modalBeneficiarios" class="modal fade">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal">×</button>
+                <h4 class="modal-title">Beneficiários</h4>
+            </div>
+            <div class="modal-body">
+                <form id="formBeneficiario">
+                    <input type="hidden" id="Id" />
+                    <input type="hidden" id="ClienteId" />
+
+
+                    <div class="container">
+                        <div class="row align-items-end">
+                            <div class="col-md-4">
+                                <label for="Cpf">CPF:</label>
+                                <input type="text" id="Cpf" class="form-control" maxlength="14" placeholder="Ex.: 000.000.000-00" required />
+                            </div>
+
+                            <div class="col-md-4">
+                                <label for="Nome">Nome:</label>
+                                <input type="text" id="Nome" class="form-control" maxlength="50" placeholder="Ex.: João" required />
+                            </div>
+
+                            <div class="col-md-4">
+                                <button type="submit" class="btn btn-success" style="margin-top: 24px">Incluir</button>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                    <br />
+
+                </form>
+
+                <hr />
+
+                <div id="gridBeneficiarios">
+                    <table id="gridBeneficiarios" class="table">
+                        <thead>
+                            <tr>
+                                <th>CPF</th>
+                                <th>Nome</th>
+                                <th style="width: 160px;">Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
